@@ -13,6 +13,13 @@ These are a few groups of files that are helpful for website updates.
 | `index.html` | Text and content of main website page |
 | `vendors` | Has ionicons for icons and other random tools |
 
+## Page navigation
+
+Each page contains the full navbar so links work when you open the HTML files directly.
+Edit the navbar in `index.html` and run `python tools/sync_navigation.py` from the repository root to copy it across the site. The script marks each page's own link as current. No build step is needed to preview or publish the pages.
+
+The mobile menu and redirects for old homepage bookmarks live in `resources/js/script.js`. When changing the featured project, check the corresponding description in `projects.html` as well.
+
 # Maintaining the Website
 
 To update the code, we generally use Visual Studio Code. **Frequent previews are a must!** We preview the changes before making pull requests on GitHub with the [Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). Opening the `.html` files in a broswer can achieve a similar result too.

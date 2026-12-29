@@ -4,49 +4,59 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HPVDT is a student organization at the University of Toronto focused on the design and construction of innovative human-powered vehicles.">
+    <meta name="description" content="Join the University of Toronto Human Powered Vehicles Design Team on Discord and explore general and electronics roles.">
 
     <link rel="stylesheet" type="text/css" href="vendors/css/normalize.css">
     <link rel="stylesheet" type="text/css" href="vendors/css/grid.css">
-    <link rel="stylesheet" type="text/css" href="resources/css/style.css">
-    <link rel="stylesheet" type="text/css" href="resources/css/queries_resize.css">
-    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.css">
+    <link rel="stylesheet" type="text/css" href="resources/css/style.css?v=nav3">
+    <link rel="stylesheet" type="text/css" href="resources/css/queries_resize.css?v=nav2">
     <link rel="stylesheet" type="text/css" href="vendors/css/ionicons.css">
     <link rel="stylesheet" type="text/css" href="vendors/css/animate.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;1,300&display=swap" rel="stylesheet">
-    <link rel="apple-touch-icon" sizes="180x180" href="resources/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="resources/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="resources/favicon/favicon-16x16.png">
-    <link rel="manifest" href="resources/favicon/site.webmanifest">
-    <link rel="mask-icon" href="resources/favicon/safari-pinned-tab.svg" color="#03163f">
-    <link rel="shortcut icon" href="resources/favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="resources/favicon%20hpvdt%20logo/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/favicon%20hpvdt%20logo/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="resources/favicon%20hpvdt%20logo/favicon-16x16.png">
+    <link rel="manifest" href="resources/favicon%20hpvdt%20logo/site.webmanifest">
+    <link rel="mask-icon" href="resources/favicon%20hpvdt%20logo/safari-pinned-tab.svg" color="#03163f">
+    <link rel="shortcut icon" href="resources/favicon%20hpvdt%20logo/favicon.ico">
     <meta name="msapplication-TileColor" content="#2d89ef">
-    <meta name="msapplication-config" content="resources/favicon/browserconfig.xml">
+    <meta name="msapplication-config" content="resources/favicon%20hpvdt%20logo/browserconfig.xml">
     <meta name="theme-color" content="#ffffff">
 
-    <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
-    <title> Human Powered Vehicle Design Team </title>
+    <script defer src="resources/js/script.js?v=nav3"></script>
+    <title>Join the Team | HPVDT</title>
 </head>
 
 <body>
-    <nav class="sponsorsNav">
-        <div class="top-nav">
-            <a class="logo-link" href="index.html"><img src="resources/img/white%20logo%201.png" alt="HPDT logo" class="logo"></a>
-            <ul class="main-nav sponsors-nav js--main-nav" >
-                <li><a href="index.html">Home</a></li>
-                <li><a href="team_members.html">Team Members</a></li>
-                <li><a href="sponsors.html">Sponsors</a></li>
-                <li><a href="https://skulepedia.ca/wiki/University_of_Toronto_Human_Powered_Vehicle" target="_blank">Team wiki </a></li>
-            </ul>
-            <a class="mobile-nav-icon js--nav-icon"><i class="ion-navicon"></i></a>
+    <nav class="site-header" aria-label="Main">
+        <a class="site-brand" href="index.html" aria-label="HPVDT home">
+            <img src="resources/img/white%20logo%201.png" width="306" height="28" alt="University of Toronto Human Powered Vehicles Design Team">
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-controls="page-links" aria-expanded="false" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path class="lines" d="M2 5h20M2 12h20M2 19h20"/>
+                <path class="cross" d="M3 3l18 18M21 3L3 21"/>
+            </svg>
+        </button>
+        <div class="page-links" id="page-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="leadership.html">Leadership</a>
+            <a href="team_members.html?nav=2">Members</a>
+            <a href="sponsors.html">Sponsors</a>
+            <a href="contact.html">Contact</a>
         </div>
+        <a href="join.html" aria-current="page" class="site-join">Join <span aria-hidden="true">→</span></a>
     </nav>
 
+    <main>
     <header id="header-join">
-        <h5><br><br>Join our team</h5>
+        <h5>Join our team</h5>
 
         <div class="row header-text2">
-            <p class="long-copy white"><br>HPVDT is a student organization dedicated to learning and teaching engineering principles through extraordinary, world-class projects. Our previous work includes the world’s first flapping-wing human powered aircraft, a human-powered submarine, and the fastest tandem bike in the world at 120 km/hr. We are pushing the limits of human power, sustainability, and efficiency in transportation.<br><br>You can learn more at <a href="hpvdt.skule.ca/wiki">hpvdt.skule.ca/wiki</a></p>
+            <p class="long-copy white">Join the University of Toronto’s Human Powered Vehicles Design Team.
+                Meet the team on Discord, ask questions and find out how to get involved.</p>
+            <a class="btn btn-dark" href="https://discord.gg/knfAM3XYqw">Join our Discord</a>
         </div>
     </header>
 
@@ -59,61 +69,42 @@
                     <h3><b>Roles</b><br></h3>
                 </div>
 
-                <p class="long-copy">We are looking for new team members to lead design and manufacturing efforts in our next big project. Although anyone can apply to become a team member, subsystem leadership roles will be offered to the most competitive candidates. In any role, you will be responsible for a part or subsystem with the continuous support of the rest of the team.<br><br></p>
+                <p class="long-copy">Students in any year are welcome to apply. You’ll work with other members to design, build and test a part of a human-powered vehicle. We’ll teach you the skills you need along the way.</p>
+                <br>
 
                 <div class="row team-positions">
                     <div class="col span-1-of-2">
-                        <p><span><strong>GENERAL TEAM MEMBER</strong>  </span><br><br></p>
-
+                        <p><strong>GENERAL TEAM MEMBER</strong></p>
                         <div class="role-box">
-                            <img src="resources/img/join/general.jpg"></div>
-                            <br>
-                            <button id="btn-general" class="btn btn-dark js--btn-general">Role Description</button>
+                            <img src="resources/img/join/general.jpg" alt="Applying resin to carbon fibre in the workshop">
                         </div>
-
-                        <div class="col span-1-of-2">
-                            <p><span><strong>ELECTRONICS TEAM MEMBER </strong></span><br><br></p>
-
-                            <div class="role-box"><img src="resources/img/join/electronics.jpg"></div>
-                            <br>
-                            <button href="#" id="btn-electronics" class="btn btn-dark js--btn-electronics" >Role Description</button>
-                        </div>
+                        <button id="btn-general" class="btn btn-dark js--btn-general">Role Description</button>
                     </div>
-                    <br>
+                    <div class="col span-1-of-2">
+                        <p><strong>ELECTRONICS TEAM MEMBER</strong></p>
+                        <div class="role-box">
+                            <img src="resources/img/join/electronics.jpg" alt="A team member holding a wired circuit board">
+                        </div>
+                        <button id="btn-electronics" class="btn btn-dark js--btn-electronics">Role Description</button>
+                    </div>
                 </div>
+            </div>
 
-
-                <div class="modal-general" id="general-member">
-                    <div class="modal-content">
-                        <div class="modal-header">
+            <div class="modal-general" id="general-member">
+                <div class="modal-content">
+                    <div class="modal-header">
                         <span class="close js--close-general">&times;</span>
                         <h3 style="text-align:center" class="modal-title clearfix">General Member</h3>
                     </div>
-
-
                     <div class="modal-body">
-                        <p class = "long-copy">
-                            <span><strong>About you:</strong></span><br>
-                            &#8226 You are excited about hands-on learning.<br>
-                            &#8226 You are comfortable dealing with challenges you’ve never encountered before.<br>
-                            &#8226 You can manage your time effectively between school and extracurricular activities.<br>
-                            &#8226 You are self-driven and not afraid to ask questions or to give/receive feedback.<br>><br>
-
-                            <span><strong>What you can expect to do as part of our team:</strong></span><br>
-                            &#8226 SolidWorks CAD.<br>
-                            &#8226 Woodworking, machining, and/or other manufacturing & prototyping.<br>
-                            &#8226 FEA and CAM.<br>
-                            &#8226 Applying fluid mechanics and/or aerodynamics.<br>
-                            <!-- &#8226 Carry a positive learning attitude with an interest in becoming a more knowledgeable engineering student.<br> -->
-                            &#8226 Experience in any or all of these are assets, but if you don’t
-                            have that experience, don’t worry! We’ll help you cultivate these
-                            skills. People in any year of school are welcome to apply.<br>
-                        </p>
-                        <br>
-                    </div>
-
-                    <div class="modal-footer">
-                    <!--<a class="btn btn-dark apply"  href="https://docs.google.com/forms/d/e/1FAIpQLSeSip4sHDkRFrO7NXnxIX2K5j1_FDFavQOIFyo4AzAHWn0KaQ/viewform"> Apply Now </a>-->
+                        <p class="long-copy">You’ll learn by working with other students in the shop. Bring your questions, share feedback and set aside time for the team alongside your studies.</p>
+                        <p class="long-copy"><strong>What you’ll do</strong></p>
+                        <ul class="long-copy">
+                            <li>Model parts in SOLIDWORKS.</li>
+                            <li>Build prototypes using woodworking and machining tools.</li>
+                            <li>Analyze parts using finite element analysis (FEA) and prepare them for computer-aided manufacturing (CAM).</li>
+                            <li>Apply fluid mechanics and aerodynamics to vehicle design.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -124,72 +115,47 @@
                         <span class="close js--close-electronics">&times;</span>
                         <h3 style="text-align:center" class="modal-title clearfix">Electronics Team Member</h3>
                     </div>
-
                     <div class="modal-body">
-                        <p class = "long-copy" >
-                            <span><strong>About you:</strong></span><br>
-                            &#8226 You are excited about hands-on learning.<br>
-                            &#8226 You are comfortable dealing with challenges you’ve never encountered before.<br>
-                            &#8226 You can manage your time effectively between school and extracurricular activities.<br>
-                            &#8226 You are self-driven and not afraid to ask questions or to give/receive feedback.<br><br>
-                            <span><strong>What you can expect to do as a part of our Team:</strong></span><br>
-                            &#8226 Programming in C/C++, which are our primary languages.<br>
-                            &#8226 Applying electrical engineering concepts like soldering and digital multimeter use.<br>
-                            &#8226 Work with Arduinos, Raspberry Pis or other microcontrollers.<br>
-                            &#8226 PCB design through KiCAD, which is our primary electronics design software.<br>
-                            &#8226 Experience in any or all of these are assets, but if you don’t
-                            have that experience, don’t worry! We’ll help you cultivate these
-                            skills. People in any year of school are welcome to apply.<br>
-                        </p><br>
-                    </div>
-
-
-                    <div class="modal-footer">
-                        <!--<a class="btn btn-dark apply" href="https://l.facebook.com/l.php?u=https%3A%2F%2Fforms.gle%2FBZHGKwoBvNweYUM46%3Ffbclid%3DIwAR04jLbAYhB3MDbg04Qvg1uNKmbJmC2pfDebjsKvH0bz_GWBacKZG8gnfJ0&h=AT3ZABc73xHmrzBVynIkqjMWiiUppx0WJgmSl8WoJhO-jlMC21NnMbcp3WaCAoQ7NN6_SceAp8Fg_e_-wUGa44Mbv1nWSfPcsYtDLJdI7jxPv1RvBZirbwyzmeW4My0A_vkG5Q"> Apply Now </a>-->
+                        <p class="long-copy">You’ll learn by working with other students in the shop. Bring your questions, share feedback and set aside time for the team alongside your studies.</p>
+                        <p class="long-copy"><strong>What you’ll do</strong></p>
+                        <ul class="long-copy">
+                            <li>Write C and C++ code.</li>
+                            <li>Solder components and test circuits with a digital multimeter.</li>
+                            <li>Work with Arduino boards and Raspberry Pi computers.</li>
+                            <li>Design printed circuit boards in KiCad.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
+
         </div>
     </section>
-
+    </main>
 
     <footer>
         <div class="row">
             <ul class="social-links">
-                <li><a href="https://www.facebook.com/hpvdt.skule/"><i
+                <li><a href="https://www.facebook.com/hpvdt.skule/" aria-label="Facebook"><i
                         class="ion-social-facebook"></i></a></li>
-                <li><a href="https://www.youtube.com/user/UofTHPVDT/featured"><i
+                <li><a href="https://www.youtube.com/user/UofTHPVDT/featured" aria-label="YouTube"><i
                         class="ion-social-youtube"></i></a></li>
-                <li><a href="https://www.instagram.com/hpvdt/"><i
+                <li><a href="https://www.instagram.com/hpvdt/" aria-label="Instagram"><i
                         class="ion-social-instagram"></i></a></li>
                 <!-- <li><a href="https://twitter.com/uoft_hpvdt"><i class="ion-social-twitter"></i></a> </li> -->
                 <li>
-                    <a href="http://skulepedia.ca/wiki/University_of_Toronto_Human_Powered_Vehicle">
-                        <ion-icon name="library"></ion-icon>
-                    </a></li>
-                <li><a href="https://ca.linkedin.com/company/hpvdt">
-                    <ion-icon name="logo-linkedin"></ion-icon>
+                    <a class="team-wiki" href="https://skulepedia.ca/wiki/University_of_Toronto_Human_Powered_Vehicle" target="_blank" rel="noopener">Team wiki ↗</a></li>
+                <li><a href="https://ca.linkedin.com/company/hpvdt" aria-label="LinkedIn">
+                    <i class="ion-social-linkedin"></i>
                 </a></li>
             </ul>
         </div>
         <div class="row">
-            <p>Copyright &copy; 2025 University of Toronto Human Powered Vehicles Design
+            <p>Copyright &copy; 2026 University of Toronto Human Powered Vehicles Design
                 Team<br>
                 Designed by Stefanny Perez<br>
                 Updated by Justin Lo, Luke Patterson, Khushil Nagda, Savo Bajic, and George Wang<br> <!--and Jaden Stanshall!-->
                 </p>
         </div>
     </footer>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/respond.js@1.4.2/dest/respond.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/html5shiv@3.7.3/dist/html5shiv.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/selectivizr@1.0.3/selectivizr.min.js"></script>
-    <script src="vendors/js/jquery.waypoints.min.js"></script>
-    <script src="vendors/js/jquery.waypoints.min.js"></script>
-    <script src="https://code.iconify.design/iconify-icon/1.0.1/iconify-icon.min.js"></script>
-
-    <script src="resources/js/script.js"></script>
-    <script src="resources/js/sponsors.js"></script>
-
 </body>
 </html>
